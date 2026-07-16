@@ -1,0 +1,2 @@
+nano scripts/environment.sh
+
